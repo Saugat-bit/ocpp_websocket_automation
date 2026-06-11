@@ -1,0 +1,20 @@
+{
+  "name": "ocpp-websocket-automation",
+  "version": "1.0.0",
+  "description": "OCPP 1.6 WebSocket automation testing script for multiple charging stations.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "ocpp",
+    "websocket",
+    "charger-simulator",
+    "testing"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ws": "^8.18.0"
+  }
+}
